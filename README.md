@@ -35,7 +35,10 @@ Open http://localhost:5173/
 
 ```bash
 npm run build
+npm run deploy
 ```
+
+The `deploy` script publishes the built app to GitHub Pages.
 
 ## License
 
